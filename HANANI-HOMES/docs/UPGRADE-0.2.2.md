@@ -1,0 +1,8 @@
+# HANANI HOMES 0.2.2 — Thanh toán và mã ưu đãi
+
+- Đặt phòng → Chi tiết hoặc Thanh toán: xem mã giảm giá, tiền phòng trước/sau giảm, số tiền giảm và các giao dịch. Chọn tiền mặt tại quầy, thẻ ngân hàng qua POS, chuyển khoản, phương thức khác hoặc Demo.
+- Khách hàng chỉ tạo yêu cầu thanh toán thật; nhân viên đúng phạm vi mới xác nhận sau khi nhận tiền. Phương thức khác yêu cầu ghi tên kênh khi xác nhận. Không nhập số thẻ, CVV, PIN, OTP. Không tích hợp cổng thẻ/ngân hàng thật; thời gian ghi nhận là thời điểm xác nhận tại hệ thống, không phải timestamp từ ngân hàng. Thời hạn giữ chỗ vẫn áp dụng, kể cả chọn tiền mặt.
+- Vận hành → Lịch sử giao dịch hoặc Quản trị → Giao dịch: lọc phương thức, mã đơn, mã ưu đãi, mã đối soát; xem số tiền giảm cả đơn (không cộng lặp theo giao dịch), thời gian và người thực hiện theo phân quyền cũ.
+- Đặt tại quầy có trường mã giảm giá. Mã mới được lưu snapshot; đổi tên khuyến mãi không làm đổi mã trên đơn mới. Đơn cũ lấy mã hiện tại từ quan hệ redemptions nếu có, ghi rõ tham chiếu dữ liệu cũ; thiếu liên kết không suy diễn. Không sửa lịch sử giao dịch/hoá đơn đã phát hành. Mã ưu đãi không được thêm hồi tố sau khi giữ chỗ.
+- Migration 008 thêm hai cột bookings. Dừng server trước khi cập nhật. Sao lưu thư mục data và mã nguồn; với DB ngoài mặc định, sao lưu riêng. Chạy start-windows.ps1 và Ctrl+F5.
+- Kiểm thử: 13 ca liên quan đạt; migration 0.2.1 → 0.2.2 chạy hai lần bảo toàn 30 tài khoản, 21 đơn (20 demo và 1 đơn có ưu đãi dùng cho kiểm thử), 18 giao dịch và 6 hóa đơn; khóa ngoại hợp lệ. Toàn bộ pytest chưa hoàn tất do timeout. JS qua node --check; chưa kiểm thử trực quan trình duyệt/Windows/PostgreSQL phiên bản này.

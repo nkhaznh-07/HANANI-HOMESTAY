@@ -1,0 +1,1 @@
+node --check: PASS; tinycss2 stylesheet parse: no top-level errors.

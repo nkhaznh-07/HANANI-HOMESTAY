@@ -1,0 +1,13 @@
+{
+  "created_users": 20,
+  "created_bookings": 20,
+  "existing_users": 0,
+  "existing_bookings": 0,
+  "created_receptionists": 5,
+  "skipped": []
+}
+Database ready
+Customer bookings: 20
+Reception accounts: 7
+By city: [{'city': 'Huế', 'n': 3}, {'city': 'Hà Giang', 'n': 3}, {'city': 'Hà Nội', 'n': 4}, {'city': 'Hồ Chí Minh', 'n': 2}, {'city': 'Ninh Bình', 'n': 3}, {'city': 'Đà Lạt', 'n': 3}, {'city': 'Đồng Tháp', 'n': 2}]
+By status: [{'status': 'CANCELLED', 'n': 2}, {'status': 'CHECKED_IN', 'n': 2}, {'status': 'COMPLETED', 'n': 6}, {'status': 'CONFIRMED', 'n': 4}, {'status': 'NO_SHOW', 'n': 2}, {'status': 'PAID', 'n': 3}, {'status': 'PENDING_PAYMENT', 'n': 1}]

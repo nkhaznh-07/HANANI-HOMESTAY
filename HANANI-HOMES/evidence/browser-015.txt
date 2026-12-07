@@ -1,0 +1,11 @@
+PASS home without results
+PASS menu text contrast light 14.66
+PASS menu text contrast dark 12.56
+PASS theme selection and system
+PASS menu hover click close and size
+PASS results navigation and city filter
+PASS update filters on results
+PASS account tabs and return to results
+PASS quote and hold through backend
+PASS mobile width and menu height
+PASS no JS errors; injected HTML, simulated storage, actual API, no image network

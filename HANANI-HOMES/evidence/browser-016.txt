@@ -1,0 +1,6 @@
+PASS login toast and ten demo customers
+PASS custom confirmation cancel
+PASS stop and reopen
+PASS dark confirmation, Escape and delete
+PASS history conflict shown in web popup
+PASS no native browser dialogs or JS errors

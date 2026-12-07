@@ -1,0 +1,1 @@
+Migration from actual 0.2.1 DB, twice: 30 users, 21 bookings, 18 payments, 6 invoices preserved (all original fields); legacy promo reference and foreign keys OK.

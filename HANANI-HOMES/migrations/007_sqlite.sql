@@ -1,0 +1,1 @@
+CREATE TRIGGER IF NOT EXISTS payment_channel_immutable BEFORE UPDATE ON payments WHEN OLD.status IN ('SUCCESS','REFUNDING','REFUNDED') AND (NEW.channel_detail IS NOT OLD.channel_detail OR NEW.external_reference IS NOT OLD.external_reference) BEGIN SELECT RAISE(ABORT,'PAYMENT_CHANNEL_IMMUTABLE'); END;

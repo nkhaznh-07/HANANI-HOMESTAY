@@ -1,0 +1,1 @@
+PASS: reception Hà Nội, no cross-province rows, restricted route, local walk-in selectors, admin assignment dropdown restricted; no JS errors.

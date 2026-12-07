@@ -1,0 +1,2 @@
+PASS customer: four methods, promo, no self-confirmation
+PASS employee confirms from transactions, receipt and promo persisted

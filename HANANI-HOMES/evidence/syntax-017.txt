@@ -1,0 +1,1 @@
+node --check app/static/app.js: PASS

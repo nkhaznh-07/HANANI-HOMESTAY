@@ -1,0 +1,1 @@
+Chromium navigation blocked by ERR_BLOCKED_BY_ADMINISTRATOR. No visual E2E result.

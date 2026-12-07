@@ -1,0 +1,1 @@
+BLOCKED: Chromium launched, but page.goto('http://127.0.0.1:8765/') returned net::ERR_BLOCKED_BY_ADMINISTRATOR. No browser scenarios were executed successfully. API smoke and JS syntax check are separate evidence, not browser E2E.

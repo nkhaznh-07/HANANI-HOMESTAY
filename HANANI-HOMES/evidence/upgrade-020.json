@@ -1,0 +1,14 @@
+{
+  "preserved": {
+    "users": 30,
+    "bookings": 20,
+    "payments": 17,
+    "refunds": 0,
+    "invoices": 6,
+    "assignments": 8,
+    "audit": 20
+  },
+  "migration_twice": "PASS",
+  "integrity": "ok",
+  "foreign_key_errors": 0
+}

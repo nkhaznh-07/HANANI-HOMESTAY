@@ -1,0 +1,2 @@
+Input archive: 190 .url shortcuts + 1 PNG logo; no property photo files.
+Import tool: logo already present; 1/233 actual files present, 232 missing.

@@ -1,0 +1,23 @@
+{
+  "source": "v0.1.8 FULL, newly seeded SQLite",
+  "unchanged": [
+    "users (including hashes)",
+    "bookings",
+    "payments",
+    "invoices",
+    "assignments"
+  ],
+  "migration_repeated": 2,
+  "integrity_check": "ok",
+  "foreign_key_check": [],
+  "counts": {
+    "users": 30,
+    "bookings": 20,
+    "chinh_sach": 69,
+    "booking_policy_link": 20,
+    "gia_dem_da_chot": 41,
+    "luu_tru": 8,
+    "dong_hoa_don": 6,
+    "migration_issues": 0
+  }
+}

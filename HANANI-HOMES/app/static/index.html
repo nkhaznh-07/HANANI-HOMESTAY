@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#721f36">
+  <meta name="application-name" content="HANANI HOMES Wine Collection 0.2.3">
+  <title>HANANI HOMES — Nơi bạn thuộc về</title>
+  <link rel="icon" href="/static/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="/static/style.css?v=023">
+  <script src="/static/app.js?v=023" defer></script>
+</head>
+<body>
+  <div class="announcement">HANANI STAY <span>✦</span> Tận hưởng từng khoảnh khắc, lưu giữ từng ký ức</div>
+  <header>
+    <a class="brand" href="#home">
+      <img class="brand-logo" src="/static/images/logo.png" alt="HANANI HOMES">
+      <span>HANANI<small>H O M E S</small></span>
+    </a>
+    <nav id="nav" aria-label="Điều hướng chính"></nav>
+  </header>
+
+  <div id="flash" class="web-toast" role="status" aria-live="polite" hidden><span id="toast-icon" class="toast-icon" aria-hidden="true"></span><div><strong id="toast-title"></strong><p id="toast-message"></p></div><button id="toast-close" type="button" aria-label="Đóng thông báo">×</button></div>
+
+  <div id="quicktools" class="quick-tools" aria-label="Tiện ích nhanh">
+    <div class="theme-switcher" id="themebox">
+      <button id="themebutton" class="theme-button" type="button" aria-expanded="false" aria-controls="themepanel" title="Giao diện sáng / tối / theo hệ thống"><span class="theme-symbol" aria-hidden="true">◐</span></button>
+      <div id="themepanel" class="theme-panel" hidden>
+        <p>Giao diện</p>
+        <button type="button" data-theme-choice="light">Sáng</button>
+        <button type="button" data-theme-choice="dark">Tối</button>
+        <button type="button" data-theme-choice="system">Tự động theo hệ thống</button>
+      </div>
+    </div>
+
+    <div class="drawer-wrap" id="drawerwrap">
+      <button id="drawerbutton" class="drawer-button" type="button" aria-expanded="false" aria-controls="drawerpane" title="Mở menu nhanh">
+        <span></span><span></span><span></span>
+      </button>
+      <aside id="drawerpane" class="drawer-pane" aria-label="Menu nhanh" hidden>
+        <div class="drawer-head">
+          <strong>HANANI <span>✦</span></strong>
+          <button type="button" id="drawerclose" class="drawer-close" aria-label="Đóng menu">×</button>
+        </div>
+        <div id="drawerlinks" class="drawer-links"></div>
+      </aside>
+    </div>
+  </div>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer id="site-footer">
+    <div class="footer-shell">
+      <section>
+        <div class="footer-brand">HANANI HOMES <span>✦</span></div>
+        <p>Nơi những chuyến đi trở thành ký ức và mỗi kỳ nghỉ đều mang cảm giác như ở nhà.</p>
+        
+      </section>
+      <section>
+        <h3>Liên hệ</h3>
+        <p><strong>Hotline:</strong> 1900 6868</p>
+        <p><strong>Email:</strong> hello@hananihomes.vn</p>
+        <p><strong>Website:</strong> www.hananihomes.vn</p>
+      </section>
+      <section>
+        <h3>Văn phòng chính</h3>
+        <p>Tầng 8, Tòa nhà Hanani Tower</p>
+        <p>88 Nguyễn Trãi, Thanh Xuân, Hà Nội</p>
+        <p><strong>Giờ làm việc:</strong> 08:00 – 18:00, Thứ 2 – Thứ 7</p>
+      </section>
+      <section>
+        <h3>Thông tin pháp lý</h3>
+        <p><strong>Mã số thuế:</strong> 0101234567</p>
+        <p><strong>ĐKKD:</strong> 01A8-999-8888</p>
+        <p><strong>Đại diện:</strong> Công ty Cổ phần HANANI HOMES</p>
+      </section>
+    </div>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="modal-fixed-header">
+      <div class="modal-heading"><small>HANANI HOMES</small><strong id="modal-title">Thông tin chi tiết</strong></div>
+      <button id="modal-back" class="outline modal-back" type="button" hidden>← Quay lại</button>
+      <button class="outline popup-close" id="closemodal" type="button" aria-label="Đóng popup" title="Đóng (Esc)">×</button>
+    </div>
+    <div id="modalbody" tabindex="0"></div>
+  </dialog>
+  <dialog id="confirm-dialog" class="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <button class="outline popup-close confirm-close" id="confirm-close" type="button" aria-label="Đóng xác nhận">×</button>
+    <div class="confirm-content"><div class="confirm-emblem" aria-hidden="true">!</div>
+    <h2 id="confirm-title"></h2><p id="confirm-message"></p>
+    <div class="confirm-actions"><button id="confirm-cancel" class="outline" type="button" autofocus>Hủy bỏ</button><button id="confirm-ok" type="button">Xác nhận</button></div></div>
+  </dialog>
+</body>
+</html>

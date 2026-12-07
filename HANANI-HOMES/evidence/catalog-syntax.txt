@@ -1,0 +1,3 @@
+node --check app/static/app.js: PASS
+python -m compileall -q app scripts: PASS
+No browser E2E or Windows PowerShell execution in this run.

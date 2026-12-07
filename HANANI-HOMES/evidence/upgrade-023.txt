@@ -1,0 +1,1 @@
+Preservation of v0.2.2 legacy test DB after migration: {'users': 30, 'bookings': 21, 'payments': 18, 'invoices': 6, 'assignments': 8, 'redemptions': 1, 'audit': 25}; unchanged; integrity_check=ok; foreign_key_check=0.

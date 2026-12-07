@@ -1,0 +1,11 @@
+{
+  "sqlite": "3.46.1",
+  "objects": {
+    "index": 10,
+    "table": 48,
+    "trigger": 12,
+    "view": 3
+  },
+  "integrity": "ok",
+  "foreign_key_errors": []
+}

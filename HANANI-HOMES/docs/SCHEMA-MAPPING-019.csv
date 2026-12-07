@@ -1,0 +1,49 @@
+﻿Bảng SQL gốc,Bảng/module vận hành v0.1.9,Mức tương thích,Khác biệt / giới hạn
+co_so,properties,Tương đương một phần,"UUID; city, rental_type và gallery mở rộng"
+tai_khoan,users,Tương đương một phần,"UUID, một role; Argon2; chưa avatar"
+vai_tro,"users.role, auth.ROLES",Một phần,"4 vai trò cố định, chưa CRUD vai trò động"
+quyen,role_permissions,Một phần,Danh mục quyền chưa tách riêng
+vai_tro_quyen,role_permissions,Một phần,Ánh xạ quyền có sẵn
+gan_vai_tro,users.role,Một phần,Một vai trò/tài khoản
+phan_cong_co_so,assignments,Một phần,Lễ tân giới hạn một địa phương; chưa lịch sử hiệu lực
+khach_hang,users (CUSTOMER),Một phần,Chưa hồ sơ khách độc lập không có tài khoản
+ma_xac_thuc,reset_tokens,Một phần,Đặt lại mật khẩu; chưa xác thực SMS/đăng ký đầy đủ
+chinh_sach,"chinh_sach, booking_policy_link, properties.policy",Nâng cấp 019,"Phiên bản hủy phòng, lưu UUID; không có đủ 4 loại chính sách"
+loai_phong,room_types,Nâng cấp 019,"Bổ sung area_m2, bed_count; sức chứa ở loại phòng"
+phong,rooms,Một phần,"Sức chứa kế thừa loại phòng, giữ 5 trạng thái cũ"
+tien_nghi,catalog.AMENITIES,Một phần,Danh mục cố định trong code
+tien_nghi_co_so,properties.amenities,Một phần,Chuỗi phân cách dấu phẩy; chưa bảng nối
+tien_nghi_phong,room_types.amenities,Một phần,"Theo loại phòng, chưa riêng từng phòng"
+hinh_anh_co_so,"properties.image, properties.gallery",Một phần,JSON và file ảnh thực tế; chưa tách bản ghi ảnh
+hinh_anh_phong,"room_types.image, room_gallery()",Một phần,"Theo loại phòng, chưa từng phòng"
+quy_tac_gia,price_rules,Một phần,"Quy tắc theo loại phòng, ngày kết thúc inclusive của runtime"
+hang_thanh_vien,promotions.member_only,Một phần,Ngưỡng số lần lưu trú; chưa bảng hạng
+khuyen_mai,promotions,Một phần,Mã và chương trình chung bảng
+ma_giam_gia,promotions.code,Một phần,Chưa giới hạn mỗi khách
+don_dat_phong,bookings,Một phần,"UUID, trạng thái tiếng Anh, giữ snapshot/giá"
+lich_phong,"allocations, booking_rooms",Một phần,Giữ lịch cũ superseded khi đổi đơn
+gia_dem_da_chot,gia_dem_da_chot,Nâng cấp 019,Bảng thực; khóa lịch UUID và ngày; trigger SQLite
+ap_dung_khuyen_mai,redemptions,Một phần,"Giữ liên kết đơn và ưu đãi, trạng thái active"
+yeu_cau_dat_phong,change_requests,Nâng cấp 019,"Loại yêu cầu, dữ liệu đổi, người xử lý, kết quả"
+giao_dich,payments,Nâng cấp 019,Giữ DEMO và view trạng thái tiếng Việt; không có cổng thật
+hoan_tien,refunds,Nâng cấp 019,Ràng buộc số tiền và bất biến SQLite
+luu_tru,luu_tru,Nâng cấp 019,"Theo phòng; nhân viên cũ không rõ để NULL, người mới ghi ID"
+loai_dich_vu,services,Chưa tách,Chưa bảng loại dịch vụ
+dich_vu,services,Một phần,Đơn giá theo cơ sở
+su_dung_dich_vu,charges.service_id,Một phần,Gắn đơn thay vì lưu trú riêng; chưa trạng thái thực hiện
+phu_thu,charges (service_id IS NULL),Một phần,Gộp charges; chưa gắn lưu trú riêng
+hoa_don,invoices,Một phần,Hóa đơn phát hành cuối kỳ
+dong_hoa_don,dong_hoa_don,Nâng cấp 019,Dòng riêng; thành tiền qua view/API
+don_dep,housekeeping,Một phần,"Chờ/đã xong, chưa đầy đủ trạng thái và phân công"
+ca_lam,shifts,Một phần,Chưa thời điểm bàn giao riêng
+cong_viec,tasks,Một phần,Chưa liên kết ca và hạn xử lý
+chi_phi,expenses,Một phần,Chưa liên kết phân công người ghi
+hoi_thoai,messages.booking_id,Chưa tách,Hội thoại suy ra theo đơn
+tin_nhan,messages,Một phần,Chưa read timestamp
+khieu_nai,complaints,Một phần,Chưa cấp xử lý/chuyển cấp
+danh_gia,reviews,Một phần,"Kiểm tra lưu trú, chưa chờ duyệt riêng"
+anh_danh_gia,reviews.image,Một phần,Một URL ảnh
+phan_hoi_danh_gia,reviews.reply,Một phần,"Một phản hồi, chưa bản ghi riêng"
+thong_bao,"notifications, outbox",Một phần,"Thông báo và email, chưa SMS"
+nhat_ky,audit,Một phần,UUID và JSON
+lan_sao_luu,"scripts/backup.py, backup_daily.py",Một phần,"File sao lưu, chưa bảng ghi lần sao lưu"

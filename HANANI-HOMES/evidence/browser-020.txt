@@ -1,0 +1,1 @@
+PASS: Chromium, API bridge to FastAPI TestClient, booking payment/timeline, transaction and activity routes, dark mode. Image/network loading not tested.

@@ -1,0 +1,12 @@
+Navigation fallback: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://hanani.test/#manage
+Call log:
+  - navigating to "http://hanani.test/#manage", waiting until "domcontentloaded"
+
+PASS close pinned during scroll & detail/back
+PASS Giá theo mùa add/detail/edit/back
+PASS Dịch vụ add/detail/edit/back
+PASS Chi phí add/detail/edit/back
+PASS Ca làm add/detail/edit/back
+PASS Công việc add/detail/edit/back
+PASS staff popup
+PASS mobile dark fixed close, no page errors

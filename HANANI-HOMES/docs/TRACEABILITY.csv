@@ -1,0 +1,160 @@
+﻿ID,Nghiệp vụ gốc,Mô tả gốc,Trạng thái triển khai (không phải nghiệm thu),Vị trí / giới hạn
+KH01,Đăng ký tài khoản,"Tạo tài khoản bằng thông tin cá nhân, email, số điện thoại và mật khẩu.",Có mã xử lý,auth/register
+KH02,Đăng nhập,Đăng nhập bằng email/số điện thoại và mật khẩu.,Có mã xử lý,auth/login
+KH03,Quên mật khẩu,Yêu cầu khôi phục mật khẩu qua phương thức xác thực được hỗ trợ.,Một phần,"auth/forgot,reset (SMTP untested)"
+KH04,Quản lý hồ sơ cá nhân,"Xem và cập nhật họ tên, số điện thoại, email, ảnh đại diện và thông tin cá nhân.",Một phần,me (no avatar)
+KH05,Đổi mật khẩu,Thay đổi mật khẩu tài khoản.,Có mã xử lý,me/password
+KH06,Tìm kiếm Homestay,"Tìm theo địa điểm, ngày nhận/trả phòng, số khách và số phòng.",Một phần,availability (multi-room search absent)
+KH07,Lọc và sắp xếp,"Lọc theo giá, loại phòng, tiện nghi, sức chứa; sắp xếp theo tiêu chí phù hợp.",Một phần,availability (filters basic)
+KH08,Xem danh sách Homestay,Hiển thị các cơ sở đang hoạt động và được công khai.,Có mã xử lý,properties
+KH09,Xem chi tiết Homestay,"Xem địa chỉ, mô tả, hình ảnh, tiện nghi, chính sách và liên hệ.",Một phần,properties (no dedicated details page)
+KH10,Xem chi tiết phòng,"Xem loại phòng, diện tích, sức chứa, giường, tiện nghi, hình ảnh và giá.",Có mã xử lý,"catalog/offers, availability: diện tích/số giường tùy khai báo; giao diện chi tiết loại phòng"
+KH11,Kiểm tra tình trạng phòng,Kiểm tra phòng còn khả dụng trong khoảng thời gian lưu trú.,Có mã xử lý,availability
+KH12,Đặt phòng,"Chọn cơ sở, phòng, ngày nhận/trả phòng và số lượng khách.",Có mã xử lý,bookings (UI single room)
+KH13,Xem tổng tiền,"Tính tiền phòng, phụ thu, dịch vụ, thuế/phí và giảm giá nếu có.",Một phần,bookings/quote (no tax/guest surcharge)
+KH14,Áp dụng khuyến mãi,Nhập mã giảm giá hoặc sử dụng ưu đãi đủ điều kiện.,Có mã xử lý,bookings/quote
+KH15,Thanh toán,"Thanh toán qua các phương thức được hệ thống hỗ trợ như VNPay, MoMo hoặc chuyển khoản.",Một phần,bookings/payments (no VNPay/MoMo)
+KH16,Xem kết quả thanh toán,Nhận thông báo giao dịch thành công hoặc thất bại.,Có mã xử lý,bookings/{id}
+KH17,Quản lý đặt phòng,Xem danh sách đơn đặt phòng và chi tiết từng đơn.,Có mã xử lý,bookings
+KH18,Hủy đặt phòng,Gửi yêu cầu hủy theo chính sách và điều kiện đặt phòng.,Có mã xử lý,"bookings/{id}/changes kind=CANCEL, staff/booking-requests/{id}/approve; giữ API hủy trực tiếp tương thích"
+KH19,Yêu cầu thay đổi đặt phòng,"Gửi yêu cầu thay đổi ngày lưu trú, số khách hoặc phòng nếu được phép.",Một phần,"Đổi ngày qua UI; API có thể đổi số khách/phòng cùng cơ sở nếu tổng tiền không đổi, không có ưu đãi; giao dịch nguyên tử"
+KH20,Xem lịch sử đặt phòng,"Theo dõi các lần đặt phòng đã hoàn thành, hủy hoặc chưa hoàn thành.",Có mã xử lý,bookings
+KH21,Xem hóa đơn,Xem hóa đơn và chi tiết chi phí lưu trú.,Có mã xử lý,"booking_details, dong_hoa_don và v_tong_hoa_don"
+KH22,Chat với cơ sở,Gửi tin nhắn trao đổi với nhân viên hoặc cơ sở lưu trú.,Một phần,"bookings/messages (booking only, no live)"
+KH23,Đánh giá Homestay,Chấm điểm sao và viết nhận xét sau khi sử dụng dịch vụ.,Có mã xử lý,bookings/review
+KH24,Gửi hình ảnh đánh giá,Đính kèm hình ảnh thực tế trong đánh giá nếu được hỗ trợ.,Một phần,bookings/review (URL only)
+KH25,Xem phản hồi đánh giá,Xem phản hồi của cơ sở đối với đánh giá của khách hàng.,Có mã xử lý,bookings/{id} review
+LT01,Đăng nhập,Đăng nhập bằng tài khoản nhân viên.,Có mã xử lý,auth/login
+LT02,Xem thông tin khách hàng,Tra cứu thông tin và lịch sử lưu trú của khách.,Một phần,staff/users
+LT03,Quản lý thông tin khách,Thêm mới hoặc cập nhật thông tin khách theo quyền hạn.,Một phần,staff/users (customer update missing)
+LT04,Tra cứu đặt phòng,"Tìm theo mã đơn, tên khách, số điện thoại hoặc thời gian.",Có mã xử lý,bookings?q
+LT05,Xem danh sách đặt phòng,Theo dõi các đơn thuộc cơ sở phụ trách.,Có mã xử lý,bookings
+LT06,Xác nhận đặt phòng,Kiểm tra điều kiện và xác nhận đơn theo quy trình được phân quyền.,Có mã xử lý,bookings/actions/confirm
+LT07,Tiếp nhận khách trực tiếp,Ghi nhận khách đặt phòng tại quầy nếu cơ sở cho phép.,Có mã xử lý,staff/walk-in
+LT08,Kiểm tra thông tin khách,Đối chiếu thông tin khách với thông tin đặt phòng.,Một phần,bookings/actions/verify (boolean)
+LT09,Thực hiện Check-in,Ghi nhận khách nhận phòng và thời điểm nhận phòng.,Có mã xử lý,"check-in tạo luu_tru theo phòng, ghi người thao tác"
+LT10,Kiểm tra tình trạng phòng,Kiểm tra phòng đã sẵn sàng trước khi bàn giao.,Có mã xử lý,bookings/{id} rooms
+LT11,Theo dõi khách đang lưu trú,Xem danh sách khách đang ở tại cơ sở.,Có mã xử lý,bookings (status)
+LT12,Ghi nhận dịch vụ phát sinh,"Ghi nhận dịch vụ như giặt là, BBQ, đưa đón sân bay.",Có mã xử lý,bookings/charges
+LT13,Ghi nhận phụ thu,Ghi nhận chi phí phát sinh theo quy định.,Có mã xử lý,bookings/charges
+LT14,Lập hóa đơn,"Tổng hợp tiền phòng, dịch vụ, phụ thu và khoản cần thanh toán.",Có mã xử lý,"bill và dong_hoa_don; tách giảm giá, dịch vụ, phụ thu"
+LT15,Thực hiện Check-out,Hoàn tất thủ tục trả phòng và cập nhật trạng thái lưu trú.,Có mã xử lý,"check-out kết thúc luu_tru, lập dòng hóa đơn"
+LT16,Tiếp nhận hủy đặt phòng,Tiếp nhận và xử lý yêu cầu hủy trong phạm vi quyền hạn.,Có mã xử lý,"staff/booking-requests: duyệt/từ chối, kiểm tra phạm vi"
+LT17,Xử lý khách không đến,Ghi nhận trường hợp khách không đến nhận phòng (No-show).,Một phần,bookings/actions/no-show (after checkout date)
+LT18,Quản lý tin nhắn,Xem và phản hồi tin nhắn của khách hàng.,Có mã xử lý,bookings/messages
+LT19,Tiếp nhận phản ánh,"Ghi nhận khiếu nại, sự cố hoặc yêu cầu hỗ trợ.",Có mã xử lý,bookings/complaints
+LT20,Bàn giao ca,"Ghi nhận tình trạng đặt phòng, khách lưu trú và vấn đề cần xử lý khi kết thúc ca.",Chưa triển khai,shift handover not implemented
+QL01,Xem thông tin cơ sở,Xem thông tin Homestay được phân công.,Có mã xử lý,manage/properties
+QL02,Cập nhật thông tin cơ sở,"Cập nhật tên, địa chỉ, mô tả, hình ảnh, tiện nghi và liên hệ.",Có mã xử lý,manage/properties PATCH
+QL03,Quản lý hình ảnh,"Thêm, sửa, xóa hình ảnh của cơ sở.",Một phần,properties.image URL only
+QL04,Quản lý tiện nghi,Cập nhật các tiện nghi được cung cấp.,Một phần,properties.amenities text
+QL05,Quản lý chính sách,"Cập nhật giờ nhận/trả phòng, chính sách trẻ em, vật nuôi và hủy phòng.",Một phần,"chinh_sach, booking_policy_link; chưa đầy đủ chính sách trẻ em/vật nuôi"
+QL06,Quản lý loại phòng,"Thêm, sửa, xóa loại phòng như phòng đơn, phòng đôi, phòng gia đình.",Một phần,manage/room-types (no delete)
+QL07,Quản lý phòng,"Thêm, sửa, xóa thông tin từng phòng cụ thể.",Một phần,manage/rooms (deactivate)
+QL08,Quản lý sức chứa,Thiết lập số lượng khách tối đa của từng phòng.,Có mã xử lý,room-types.capacity
+QL09,Quản lý tiện nghi phòng,"Cập nhật tiện nghi, thiết bị và hình ảnh phòng.",Một phần,"room-types.amenities,image"
+QL10,Quản lý giá phòng,Thiết lập giá phòng theo loại phòng hoặc phòng cụ thể.,Có mã xử lý,room-types.base_price
+QL11,Quản lý giá theo thời điểm,"Thiết lập giá ngày thường, cuối tuần, lễ, Tết và mùa du lịch.",Có mã xử lý,manage/prices
+QL12,Quản lý trạng thái phòng,"Cập nhật trạng thái trống, đã đặt, đang sử dụng, dọn dẹp hoặc bảo trì.",Một phần,staff/rooms (derived transitions)
+QL13,Quản lý lịch phòng,Theo dõi lịch đặt phòng và tình trạng sử dụng.,Có mã xử lý,staff/calendar
+QL14,Quản lý bảo trì,"Ghi nhận phòng cần sửa chữa, bảo dưỡng và cập nhật tiến độ.",Có mã xử lý,staff/maintenance
+QL15,Quản lý vệ sinh,Theo dõi dọn dẹp và xác nhận phòng sẵn sàng đón khách.,Có mã xử lý,staff/rooms/clean
+QL16,Thêm dịch vụ,Tạo dịch vụ mới tại cơ sở.,Có mã xử lý,manage/services POST
+QL17,Cập nhật dịch vụ,"Chỉnh sửa tên, mô tả, hình ảnh và thông tin dịch vụ.",Có mã xử lý,manage/services PATCH
+QL18,Xóa/ngừng dịch vụ,Ngừng cung cấp dịch vụ không còn hoạt động.,Có mã xử lý,services.active
+QL19,Quản lý giá dịch vụ,Thiết lập đơn giá và cách tính phí.,Một phần,"services.price,unit (quantity billing only)"
+QL20,Theo dõi dịch vụ sử dụng,Xem danh sách dịch vụ khách đã sử dụng.,Một phần,charges in booking bill
+QL21,Thêm nhân viên,Tạo tài khoản nhân viên thuộc cơ sở.,Có mã xử lý,staff/users POST
+QL22,Cập nhật nhân viên,Cập nhật thông tin nhân viên.,Có mã xử lý,staff/users PATCH
+QL23,Khóa tài khoản nhân viên,Ngừng quyền truy cập khi nhân viên nghỉ việc hoặc không còn được phân công.,Có mã xử lý,staff/users PATCH active
+QL24,Phân công công việc,Phân công nhiệm vụ cho nhân viên trong cơ sở.,Có mã xử lý,manage/tasks
+QL25,Quản lý ca làm,Theo dõi và sắp xếp lịch làm việc của nhân viên.,Có mã xử lý,manage/shifts
+QL26,Theo dõi đặt phòng,Xem các đơn đặt phòng thuộc cơ sở.,Có mã xử lý,bookings
+QL27,Theo dõi khách lưu trú,Xem danh sách khách đang sử dụng dịch vụ.,Có mã xử lý,bookings CHECKED_IN
+QL28,Quản lý doanh thu,Theo dõi doanh thu phòng và dịch vụ.,Một phần,reports BC05-06
+QL29,Quản lý chi phí,"Ghi nhận chi phí điện, nước, vệ sinh, bảo trì và nhân sự.",Có mã xử lý,manage/expenses
+QL30,Theo dõi lợi nhuận,Tổng hợp doanh thu và chi phí để tính lợi nhuận.,Một phần,reports BC08
+QL31,Xử lý đánh giá,Xem và phản hồi đánh giá của khách hàng.,Có mã xử lý,staff/reviews
+QL32,Xử lý khiếu nại,Tiếp nhận và xử lý phản ánh của khách.,Có mã xử lý,manage/complaints
+AD01,Thêm cơ sở Homestay,Tạo cơ sở mới trên hệ thống.,Có mã xử lý,manage/properties POST
+AD02,Cập nhật cơ sở,Chỉnh sửa thông tin cơ sở.,Có mã xử lý,manage/properties PATCH
+AD03,Ngừng hoạt động cơ sở,Ngừng cung cấp dịch vụ hoặc lưu trữ cơ sở theo quy định.,Có mã xử lý,properties.active
+AD04,Duyệt cơ sở,Kiểm tra và phê duyệt cơ sở trước khi công khai.,Có mã xử lý,properties.approved
+AD05,Quản lý danh sách cơ sở,Xem và tìm kiếm toàn bộ Homestay trong chuỗi.,Có mã xử lý,manage/properties
+AD06,Phân công quản lý,Gán người quản lý phụ trách từng cơ sở.,Có mã xử lý,staff/users assignments
+AD07,Theo dõi hoạt động cơ sở,Giám sát trạng thái và hiệu quả vận hành.,Một phần,reports/operations
+AD08,Quản lý tài khoản,"Xem, thêm, sửa và khóa tài khoản theo quyền hạn.",Có mã xử lý,staff/users
+AD09,Quản lý vai trò,Tạo và cập nhật vai trò trong hệ thống.,Chưa triển khai,dynamic role CRUD
+AD10,Quản lý quyền,Thiết lập quyền truy cập theo từng chức năng.,Chưa triển khai,permission CRUD
+AD11,Phân quyền người dùng,Gán vai trò cho tài khoản.,Có mã xử lý,staff/users role PATCH
+AD12,Phân công phạm vi cơ sở,Giới hạn quản lý và lễ tân trong phạm vi được giao.,Có mã xử lý,staff/users assignments
+AD13,Theo dõi hoạt động người dùng,Kiểm tra lịch sử đăng nhập và thao tác quan trọng.,Có mã xử lý,admin/audit
+AD14,Tạo chương trình khuyến mãi,Tạo các chương trình ưu đãi.,Có mã xử lý,manage/promotions
+AD15,Quản lý mã giảm giá,"Tạo, sửa, khóa và ngừng mã giảm giá.",Có mã xử lý,"promotions.code,active"
+AD16,Thiết lập điều kiện áp dụng,"Quy định thời gian, số lần sử dụng, mức giảm và giá trị đơn tối thiểu.",Có mã xử lý,promotions conditions basic
+AD17,Quản lý ưu đãi thành viên,Thiết lập chương trình dành cho khách hàng thân thiết.,Một phần,member_only threshold fixed
+AD18,Quản lý Flash Sale,Tạo chương trình giảm giá theo thời gian.,Một phần,promotion time window only
+AD19,Theo dõi hiệu quả khuyến mãi,Thống kê lượt sử dụng và chi phí ưu đãi.,Một phần,"redemption data stored, no dedicated analytics"
+AD20,Xem đánh giá,Theo dõi đánh giá trên toàn hệ thống.,Có mã xử lý,staff/reviews
+AD21,Kiểm duyệt đánh giá,Xử lý nội dung vi phạm quy định.,Có mã xử lý,staff/reviews visible
+AD22,Quản lý phản hồi,Theo dõi phản hồi giữa khách hàng và cơ sở.,Có mã xử lý,staff/reviews reply
+AD23,Xử lý khiếu nại,Tiếp nhận và giải quyết khiếu nại cần can thiệp cấp hệ thống.,Có mã xử lý,manage/complaints
+AD24,Theo dõi giao dịch,Xem các giao dịch thanh toán trên toàn chuỗi.,Có mã xử lý,admin/transactions
+AD25,Quản lý hoàn tiền,Kiểm tra và phê duyệt hoàn tiền theo quy trình.,Có mã xử lý,admin/refunds
+AD26,Quản lý chính sách chung,"Thiết lập quy định chung về đặt phòng, thanh toán và hủy phòng.",Chưa triển khai,chain policy CRUD
+AD27,Quản lý danh mục chung,"Quản lý danh mục tiện nghi, loại dịch vụ và cấu hình dùng chung.",Chưa triển khai,shared catalog CRUD
+AD28,Theo dõi nhật ký hệ thống,Kiểm tra lịch sử thao tác quan trọng.,Có mã xử lý,admin/audit
+AD29,Tổng quan doanh thu,Xem doanh thu toàn chuỗi và từng cơ sở.,Một phần,reports revenue
+AD30,Tổng quan đặt phòng,Theo dõi tổng số đơn đặt phòng.,Có mã xử lý,reports BC09
+AD31,Tổng quan công suất phòng,Theo dõi tỷ lệ phòng được sử dụng.,Một phần,reports BC13
+AD32,Thống kê cơ sở nổi bật,Xác định cơ sở có doanh thu hoặc hiệu quả hoạt động cao.,Một phần,reports BC22
+AD33,Thống kê khách hàng,"Theo dõi khách mới, khách quay lại và khách thân thiết.",Một phần,reports BC15-18
+AD34,Thống kê giao dịch,"Theo dõi giao dịch thành công, thất bại và hoàn tiền.",Một phần,"admin/transactions list, no aggregate"
+HT01,Xác thực tài khoản,Kiểm tra thông tin đăng nhập và trạng thái tài khoản.,Có mã xử lý,auth
+HT02,Kiểm tra quyền truy cập,Xác định người dùng được phép truy cập chức năng nào.,Có mã xử lý,auth.require
+HT03,Kiểm tra phạm vi cơ sở,Đảm bảo người dùng chỉ truy cập dữ liệu cơ sở được phân công.,Có mã xử lý,auth.scope
+HT04,Gửi email đăng ký,Gửi email xác nhận hoặc thông báo đăng ký.,Một phần,outbox SMTP (untested)
+HT05,Gửi email đặt phòng,Gửi thông tin đặt phòng cho khách hàng.,Một phần,outbox SMTP
+HT06,Gửi email thanh toán,Gửi xác nhận thanh toán và thông tin hóa đơn khi phù hợp.,Một phần,outbox SMTP
+HT07,Gửi email khôi phục mật khẩu,Gửi thông tin xác thực đặt lại mật khẩu.,Một phần,reset token SMTP
+HT08,Gửi thông báo,"Thông báo về đặt phòng, thanh toán, thay đổi hoặc hủy.",Có mã xử lý,notifications
+HT09,Kiểm tra tình trạng phòng,Kiểm tra phòng có bị trùng lịch đặt hay không.,Có mã xử lý,allocations exclusion/trigger
+HT10,Giữ phòng tạm thời,Tạm giữ phòng trong thời gian thanh toán được quy định.,Có mã xử lý,bookings HOLD
+HT11,Giải phóng phòng,Giải phóng phòng khi giao dịch thất bại hoặc hết thời gian giữ.,Có mã xử lý,expire/payment failure
+HT12,Cập nhật trạng thái phòng,"Đồng bộ trạng thái khi khách đặt, nhận, trả hoặc phòng cần vệ sinh/bảo trì.",Có mã xử lý,sync_rooms
+HT13,Cập nhật trạng thái đặt phòng,Tự động cập nhật trạng thái đơn theo từng bước nghiệp vụ.,Có mã xử lý,transition
+HT14,Xử lý thanh toán,Tiếp nhận và xử lý kết quả từ cổng thanh toán.,Một phần,"manual/demo, no provider webhook"
+HT15,Xử lý hoàn tiền,Ghi nhận và cập nhật kết quả hoàn tiền.,Một phần,manual/demo refund; SQLite trigger giới hạn hoàn tiền; chưa cổng thật
+HT16,Tính giá phòng,"Tính giá theo ngày ở, số khách, mùa và chính sách giá.",Một phần,"nightly, gia_dem_da_chot; chưa giá riêng theo trẻ em"
+HT17,Áp dụng khuyến mãi,Kiểm tra điều kiện và tính mức giảm hợp lệ.,Có mã xử lý,domain.discount
+HT18,Tính chi phí phát sinh,Tổng hợp chi phí dịch vụ và phụ thu.,Có mã xử lý,domain.bill
+HT19,Tạo hóa đơn,Tổng hợp chi phí và tạo thông tin hóa đơn.,Có mã xử lý,"invoice checkout, dong_hoa_don, v_tong_hoa_don"
+HT20,Lưu lịch sử hoạt động,Ghi nhận thao tác quan trọng của người dùng.,Một phần,audit main mutations
+HT21,Kiểm tra dữ liệu đầu vào,Kiểm tra tính hợp lệ của dữ liệu trước khi lưu.,Một phần,DTO and validation (not all)
+HT22,Xử lý lỗi,Ghi nhận và xử lý lỗi trong quá trình hoạt động.,Một phần,HTTP errors/worker logs
+HT23,Sao lưu dữ liệu,Thực hiện sao lưu dữ liệu định kỳ theo cấu hình.,Một phần,scripts backup (scheduler external)
+HT24,Đồng bộ dữ liệu,"Đảm bảo dữ liệu đặt phòng, phòng, thanh toán và hóa đơn nhất quán.",Có mã xử lý,"transaction core flows, migration 004/005 và kiểm thử; không phải nghiệm thu toàn diện"
+BC01,Báo cáo doanh thu ngày,Thống kê doanh thu theo ngày.,Một phần,reports.BC01
+BC02,Báo cáo doanh thu tháng,Tổng hợp doanh thu theo tháng.,Một phần,reports.BC02
+BC03,Báo cáo doanh thu năm,Tổng hợp doanh thu theo năm.,Một phần,reports.BC03
+BC04,Báo cáo doanh thu theo cơ sở,So sánh doanh thu giữa các Homestay.,Một phần,reports.BC04
+BC05,Báo cáo doanh thu phòng,Thống kê doanh thu từ hoạt động cho thuê phòng.,Một phần,reports.BC05
+BC06,Báo cáo doanh thu dịch vụ,Thống kê doanh thu từ dịch vụ đi kèm.,Một phần,reports.BC06
+BC07,Báo cáo chi phí,Tổng hợp chi phí vận hành từng cơ sở.,Có mã xử lý,reports.BC07
+BC08,Báo cáo lợi nhuận,Tính lợi nhuận dựa trên doanh thu và chi phí.,Một phần,reports.BC08
+BC09,Thống kê số lượng đặt phòng,Tổng số đơn theo thời gian.,Có mã xử lý,reports.BC09
+BC10,Thống kê đơn hoàn thành,Số lượng đơn đã hoàn tất lưu trú.,Có mã xử lý,reports.BC10
+BC11,Thống kê đơn hủy,Số lượng đơn bị hủy.,Một phần,reports.BC11
+BC12,Thống kê No-show,Số lượng khách không đến nhận phòng.,Một phần,reports.BC12
+BC13,Thống kê công suất phòng,Tính tỷ lệ phòng được sử dụng trong khoảng thời gian.,Một phần,reports.BC13 (historical capacity estimate)
+BC14,Thống kê phòng trống,Theo dõi số lượng phòng chưa được sử dụng.,Một phần,reports.BC14 (room nights)
+BC15,Thống kê khách hàng mới,Số lượng khách hàng đăng ký mới.,Một phần,reports.BC15 (scope approximation)
+BC16,Thống kê khách hàng quay lại,Số lượng khách đã lưu trú và tiếp tục đặt phòng.,Một phần,reports.BC16
+BC17,Thống kê khách hàng thân thiết,Xác định khách có tần suất hoặc giá trị sử dụng cao.,Một phần,reports.BC17 (fixed threshold)
+BC18,Thống kê lượt khách lưu trú,Tổng số lượt khách theo thời gian và cơ sở.,Một phần,reports.BC18
+BC19,Thống kê dịch vụ được sử dụng,Xác định dịch vụ được khách sử dụng nhiều nhất.,Có mã xử lý,reports.BC19
+BC20,Thống kê doanh thu dịch vụ,So sánh doanh thu giữa các dịch vụ.,Có mã xử lý,reports.BC20
+BC21,Thống kê loại phòng phổ biến,Xác định loại phòng được đặt nhiều nhất.,Có mã xử lý,reports.BC21
+BC22,Thống kê cơ sở hiệu quả,Xác định Homestay có hiệu quả kinh doanh cao.,Một phần,reports.BC22
+BC23,Thống kê đánh giá,Tổng hợp điểm đánh giá trung bình của các cơ sở.,Có mã xử lý,reports.BC23
+BC24,So sánh hiệu quả cơ sở,"So sánh doanh thu, công suất và lợi nhuận giữa các cơ sở.",Một phần,reports.BC24

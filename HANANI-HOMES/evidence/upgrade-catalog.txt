@@ -1,0 +1,2 @@
+SQLite migration smoke executed using original v0.1.1 code to seed a database and create a real booking, then v0.1.2 code to migrate and reopen it.
+UPGRADE PASS: 49 properties, old 5 users, 3 staff assignments, 1 booking and active allocation retained, login works; second startup is idempotent.

@@ -1,0 +1,27 @@
+Database ready
+{
+  "created_users": 10,
+  "created_bookings": 10,
+  "existing_users": 0,
+  "existing_bookings": 0,
+  "skipped": []
+}
+{
+  "created_users": 10,
+  "created_bookings": 10,
+  "existing_users": 10,
+  "existing_bookings": 10,
+  "created_receptionists": 5,
+  "skipped": []
+}
+Preserved: users 15 current: 30
+Preserved: bookings 10 current: 20
+Preserved: properties 49 current: 49
+{
+  "created_users": 0,
+  "created_bookings": 0,
+  "existing_users": 20,
+  "existing_bookings": 20,
+  "created_receptionists": 0,
+  "skipped": []
+}
